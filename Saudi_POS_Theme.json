@@ -1,0 +1,44 @@
+{
+  "name": "Saudi POS Spending",
+  "dataColors": [
+    "#1F6F78",
+    "#F28C38",
+    "#3B82C4",
+    "#8A9BA8",
+    "#E0B04D",
+    "#6C5B7B",
+    "#2E9E6A",
+    "#D64545"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1F2933",
+  "tableAccent": "#1F6F78",
+  "good": "#2E9E6A",
+  "neutral": "#E0B04D",
+  "bad": "#D64545",
+  "maximum": "#F28C38",
+  "center": "#FFFFFF",
+  "minimum": "#3B82C4",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#1F2933"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 14,
+      "color": "#1F2933"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 11,
+      "color": "#1F2933"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#52606D"
+    }
+  }
+}
